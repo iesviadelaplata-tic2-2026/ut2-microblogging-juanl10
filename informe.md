@@ -1,90 +1,55 @@
-# Informe: Bitácora de motocross y motos deportivas
+# Comparación de plataformas de microblogging
 
-He creado una bitácora digital titulada **Motocross y motos deportivas**, dedicada al mundo de las motos, las carreras, la velocidad y la adrenalina. El objetivo es compartir publicaciones de diferentes tipos relacionadas con mis aficiones, utilizando HTML y CSS para diseñar una página web con apariencia de red social.
+**Bitácora: Motocross y motos deportivas**
 
-## 1. Estructura y contenido de la bitácora
+## 1. Tabla comparativa
 
-La página está organizada en forma de timeline, es decir, una columna central donde aparecen las publicaciones ordenadas una debajo de otra.
+He comparado X, Threads y Bluesky, tres plataformas que permiten publicar mensajes, fotografías, vídeos y compartir contenidos.
 
-He creado un total de **11 publicaciones**, utilizando diferentes formatos para que la bitácora sea variada y visual.
+| Característica | X | Threads | Bluesky |
+|---|---|---|---|
+| Empresa u organización responsable | X Corp. | Meta Platforms | Bluesky Social PBC |
+| Tipo | Centralizada | Centralizada (con interoperabilidad opcional con el fediverso) | Descentralizada, basada en AT Protocol |
+| Límite de caracteres | 280 caracteres (más con suscripción) | 500 caracteres (permite adjuntar textos de hasta 10.000) | 300 caracteres |
+| Edad mínima | 13 años | 13 años | 13 años |
+| Cómo decide qué ves | Algoritmo en «Para ti» y orden cronológico en «Siguiendo» | Algoritmo en «Para ti» y orden cronológico en «Siguiendo» | Orden cronológico en «Siguiendo» y algoritmos personalizables en otros canales |
+| ¿Se pueden insertar publicaciones en otras webs? | Sí | Sí | Sí |
 
-| Publicación | Tipo | Contenido |
-|---|---|---|
-| 1 | Texto | Presentación de la bitácora y de mi afición por las motos. |
-| 2 | Fotografía propia | Imagen de una moto Yamaha de motocross. |
-| 3 | Cita | Frase de Robert Collier relacionada con el esfuerzo y la motivación. |
-| 4 | Enlace | Enlace a la página oficial de Yamaha. |
-| 5 | Diálogo | Conversación sobre las diferencias entre motocross y motos deportivas. |
-| 6 | Vídeo | Vídeo de YouTube relacionado con el motocross. |
-| 7 | Música | Canción insertada desde Spotify. |
-| 8 | Fotografía con licencia | Imagen de una Yamaha R1 con información sobre su autor y procedencia. |
-| 9 | Hilo 1/3 | Explicación de las características de las motos de motocross. |
-| 10 | Hilo 2/3 | Explicación de las características de las motos deportivas. |
-| 11 | Hilo 3/3 | Reflexión sobre la práctica, la responsabilidad y la seguridad. |
+## 2. Ventajas e inconvenientes
 
-## 2. Diseño y desarrollo
+### X
 
-Para desarrollar la página he utilizado dos lenguajes:
+Una de sus principales ventajas es que tiene una comunidad muy amplia y permite seguir noticias, competiciones y novedades del mundo del motor. También permite publicar fotografías y vídeos. Como inconvenientes, utiliza recomendaciones algorítmicas y algunas funciones, como las publicaciones largas, requieren una suscripción.
 
-- **HTML:** lo he utilizado para crear la estructura de la bitácora, organizar las publicaciones y añadir los diferentes elementos multimedia.
-- **CSS:** lo he utilizado para personalizar el aspecto visual de la página, los colores, los tamaños, los márgenes y la distribución de los elementos.
+### Threads
 
-He elegido una combinación de colores oscuros con detalles rojos y naranjas, porque me parece que representa bien el mundo del motor y transmite una sensación deportiva.
+Su principal ventaja es que permite compartir publicaciones de hasta 500 caracteres, fotografías y vídeos, además de estar integrado con Instagram. Puede ser útil para conseguir seguidores interesados en las motos. Sin embargo, depende del ecosistema de Meta y ofrece menos independencia respecto a su sistema de recomendaciones.
 
-Los principales elementos del diseño son:
+### Bluesky
 
-- **Cabecera:** tiene un fondo negro, un lema, el título de la bitácora y una breve descripción.
-- **Publicaciones:** aparecen en tarjetas blancas, con bordes y una línea inferior naranja que cambia a rojo cuando paso el ratón por encima.
-- **Etiquetas:** permiten identificar los temas de cada publicación, como #Motocross, #Yamaha y #MotosDeportivas.
-- **Pie de página:** muestra el autor de la bitácora, la asignatura, el centro educativo y el curso.
+Destaca por ser una plataforma basada en un protocolo abierto y por permitir elegir diferentes canales y algoritmos para descubrir publicaciones. Es interesante para compartir fotografías, vídeos, opiniones y noticias sobre motocross y motos deportivas. Su principal inconveniente es que puede resultar más difícil encontrar público al principio si todavía no se tiene una comunidad de seguidores.
 
-También he utilizado una columna central con un ancho máximo de 680 píxeles para que las publicaciones se puedan leer cómodamente.
+## 3. Conclusión
 
-## 3. Elementos multimedia
+Para publicar los contenidos de mi bitácora «Motocross y motos deportivas», elegiría **Bluesky**. Mi página está dedicada a personas interesadas en el motocross, las motos deportivas, las carreras, la velocidad y las novedades de marcas como Yamaha.
 
-He incorporado diferentes recursos multimedia para hacer la página más atractiva y completar el contenido de las publicaciones.
+En esta plataforma podría compartir fotografías de motos, vídeos de saltos y competiciones, enlaces a páginas oficiales y pequeños hilos explicando las diferencias entre distintos tipos de motocicletas. Además, sus canales personalizados pueden ayudar a encontrar usuarios interesados en el mundo del motor.
 
-**Fotografías.** He incluido dos imágenes relacionadas con mis aficiones: una fotografía de una Yamaha de motocross y otra de una Yamaha R1. La primera es una fotografía propia y la segunda incluye información sobre su autor, procedencia y licencia de Pexels.
+También es una buena elección porque mi página ya incluye un enlace para compartir sus contenidos directamente en Bluesky. De esta manera, podría conseguir visitas y dar a conocer mi bitácora a más aficionados.
 
-**Vídeo.** He insertado un vídeo de YouTube mediante un iframe, para mostrar imágenes relacionadas con los saltos y las curvas del motocross.
+## 4. Fuentes consultadas
 
-**Música.** He añadido una canción de Spotify mediante su reproductor integrado, para acompañar la temática de las motos y la velocidad.
+He utilizado principalmente páginas oficiales para comprobar las características y las normas de cada plataforma.
 
-**Enlaces.** He incorporado un enlace a la página oficial de Yamaha, donde se pueden consultar sus modelos y características.
+- X – Cómo publicar y límite de caracteres: https://help.x.com/en/using-x/how-to-post
+- X – Edad mínima: https://help.x.com/es/rules-and-policies/information-for-parents-and-minor-users
+- X – Insertar publicaciones: https://help.x.com/en/using-x/how-to-embed-a-post
+- Threads – Presentación y características: https://about.fb.com/news/2023/07/introducing-threads-new-app-text-sharing/
+- Threads – Límite ampliado de texto: https://about.fb.com/news/2025/09/attach-text-threads-posts-share-longer-perspectives/
+- Threads – Insertar publicaciones: https://developers.facebook.com/docs/graph-api/reference/oembed-post/
+- Bluesky – Preguntas frecuentes: https://bsky.social/about/faq
+- Bluesky – Condiciones y edad mínima: https://bsky.social/about/support/tos
+- Bluesky – Insertar publicaciones: https://bsky.social/about/blog/press-faq
+- Bluesky – Canales cronológicos y personalizados: https://bsky.social/about/blog/09-04-2024-welcome
 
-## 4. Características del código
-
-En el HTML he utilizado diferentes etiquetas para organizar correctamente el contenido:
-
-- `<header>` para las cabeceras.
-- `<main>` para el contenido principal.
-- `<article>` para cada publicación.
-- `<figure>` y `<figcaption>` para las fotografías y sus descripciones.
-- `<blockquote>` para mostrar la cita.
-- `<iframe>` para insertar el vídeo de YouTube y el reproductor de Spotify.
-- `<footer>` para los pies de las publicaciones y de la página.
-
-En el CSS he creado diferentes clases para controlar el diseño, como `.cabecera`, `.timeline`, `.post`, `.post-imagen`, `.etiqueta` y `.pie`.
-
-También he utilizado efectos al pasar el ratón por encima de las publicaciones y he configurado las imágenes y los reproductores para que ocupen el ancho disponible de su contenedor.
-
-## 5. Conclusión
-
-Estoy satisfecho con el resultado de mi bitácora porque he conseguido crear una página web organizada y visualmente relacionada con mi afición por las motos.
-
-He utilizado diferentes tipos de publicaciones para que el contenido no sea siempre igual y he combinado texto, fotografías, citas, enlaces, vídeos y música. Además, he aprendido a utilizar HTML para estructurar una página web y CSS para personalizar su diseño.
-
-En mi opinión, lo que más destaca es la combinación de colores oscuros con detalles rojos y naranjas, junto con las fotografías y los elementos multimedia, que hacen que la página tenga una temática deportiva.
-
-Como posible mejora, en el futuro podría añadir más publicaciones, incorporar nuevas fotografías y mejorar las opciones de interacción para que la bitácora se parezca todavía más a una red social.
-
-## 6. Recursos utilizados
-
-- **HTML y CSS:** utilizados para desarrollar la estructura y el diseño de la bitácora.
-- **Fotografía propia:** imagen de una moto Yamaha de motocross.
-- **Pexels:** fotografía de la Yamaha R1. Autor indicado en el código: Sebastian Bautista. [Ver imagen original](https://www.pexels.com/es-es/foto/noche-vehiculo-lujo-neumatico-19828715/).
-- **Yamaha:** [Página web oficial](https://www.yamaha-motor.eu/es/es/).
-- **YouTube:** vídeo insertado mediante el reproductor integrado.
-- **Spotify:** canción insertada mediante el reproductor integrado.
-
-*He utilizado la IA como ayuda para organizar. El desarrollo de la bitácora está realizado con HTML y CSS.*
+**Fecha de consulta: 3 de diciembre de 2026.**
