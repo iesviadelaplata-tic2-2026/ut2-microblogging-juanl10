@@ -1,6 +1,7 @@
+
 /*
    1. BASE
-   */
+*/
 
 * {
   margin: 0;
@@ -28,7 +29,7 @@ a:active {
 
 /*
    2. CABECERA DE LA BITÁCORA
- */
+*/
 
 .cabecera {
   background-color: #171717;
@@ -60,8 +61,46 @@ a:active {
 
 
 /*
-   3. TIMELINE (columna central con los posts)
- */
+   3. BARRA PARA COMPARTIR
+*/
+
+.compartir {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px;
+  background-color: #222222;
+  border-bottom: 4px solid #ff5a00;
+}
+
+.compartir span {
+  color: #ffffff;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.compartir a {
+  display: inline-block;
+  background-color: #ff5a00;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.compartir a:hover {
+  background-color: #d62828;
+  text-decoration: none;
+}
+
+
+/*
+   4. TIMELINE
+*/
 
 .timeline {
   width: 90%;
@@ -71,8 +110,8 @@ a:active {
 
 
 /*
-   4. POST
-  */
+   5. POST
+*/
 
 .post {
   background-color: #ffffff;
@@ -82,25 +121,21 @@ a:active {
   margin-bottom: 30px;
 }
 
-/* Al pasar el ratón, la línea inferior cambia a rojo */
 .post:hover {
   border-bottom-color: #d62828;
 }
 
-/* Autor del post */
 .post-cabecera h2 {
   font-size: 1.1rem;
   color: #d62828;
 }
 
-/* Alias, fecha y tipo de post */
 .meta {
   color: #666666;
   font-size: 0.85rem;
   margin-bottom: 16px;
 }
 
-/* Tipo de post */
 .tipo {
   background-color: #d62828;
   color: #ffffff;
@@ -110,22 +145,19 @@ a:active {
   margin-left: 6px;
 }
 
-/* Texto del post */
 .post p {
   margin-bottom: 12px;
 }
 
-/* Etiquetas */
 .etiqueta {
   font-weight: bold;
 }
 
 
 /*
-   5. MULTIMEDIA
-   */
+   6. MULTIMEDIA
+*/
 
-/* Foto con su pie */
 .post-imagen {
   position: relative;
   margin-bottom: 16px;
@@ -135,7 +167,6 @@ a:active {
   width: 100%;
 }
 
-/* Tipo de post flotando sobre la foto */
 .post-imagen .tipo {
   position: absolute;
   top: 16px;
@@ -150,7 +181,6 @@ a:active {
   margin-top: 6px;
 }
 
-/* Vídeo y música insertados */
 .post iframe,
 .post video,
 .post audio {
@@ -165,8 +195,8 @@ a:active {
 
 
 /*
-   6. CITA Y DIÁLOGO
- */
+   7. CITA Y DIÁLOGO
+*/
 
 .post blockquote {
   border-left: 4px solid #d62828;
@@ -181,14 +211,12 @@ a:active {
   margin-bottom: 6px;
 }
 
-/* Autor de la cita */
 .post blockquote footer {
   color: #666666;
   font-size: 0.9rem;
   font-style: normal;
 }
 
-/* Diálogo */
 .dialogo p {
   padding-left: 12px;
   border-left: 2px solid #ff5a00;
@@ -201,8 +229,8 @@ a:active {
 
 
 /*
-   7. PIE DEL POST (interacciones)
-    */
+   8. PIE DEL POST
+*/
 
 .post-pie {
   border-top: 1px solid #dddddd;
@@ -218,7 +246,7 @@ a:active {
 
 
 /*
-   8. PIE DE LA PÁGINA
+   9. PIE DE LA PÁGINA
 */
 
 .pie {
